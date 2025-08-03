@@ -1,0 +1,98 @@
+{
+  "eventPhotos": {
+    "fesdulo-2025": [
+      "/fesdulo2025/fesdulo-1.jpg",
+      "/fesdulo2025/fesdulo-2.jpg",
+      "/images/fesdulo2025/fesdulo-3.jpg",
+      "/images/fesdulo2025/fesdulo-4.jpg",
+      "/images/fesdulo2025/fesdulo-5.jpg",
+      "/images/fesdulo2025/fesdulo-6.jpg",
+      "/images/fesdulo2025/fesdulo-7.jpg",
+      "/images/fesdulo2025/fesdulo-8.jpg",
+      "/images/fesdulo2025/fesdulo-9.jpg",
+      "/images/fesdulo2025/fesdulo-10.jpg",
+      "/images/fesdulo2025/fesdulo-11.jpg",
+      "/images/fesdulo2025/fesdulo-12.jpg",
+      "/images/fesdulo2025/fesdulo-13.jpg",
+      "/images/fesdulo2025/fesdulo-14.jpg",
+      "/images/fesdulo2025/fesdulo-15.jpg",
+      "/images/fesdulo2025/fesdulo-16.jpg",
+      "/images/fesdulo2025/fesdulo-17.jpg",
+      "/images/fesdulo2025/fesdulo-18.jpg",
+      "/images/fesdulo2025/fesdulo-19.jpg",
+      "/images/fesdulo2025/fesdulo-20.jpg",
+      "/images/fesdulo2025/fesdulo-21.jpg",
+      "/images/fesdulo2025/fesdulo-22.jpg",
+      "/images/fesdulo2025/fesdulo-23.jpg",
+      "/images/fesdulo2025/fesdulo-24.jpg",
+      "/images/fesdulo2025/fesdulo-25.jpg",
+      "/images/fesdulo2025/fesdulo-26.jpg",
+      "/images/fesdulo2025/fesdulo-27.jpg",
+      "/images/fesdulo2025/fesdulo-28.jpg",
+      "/images/fesdulo2025/fesdulo-29.jpg",
+      "/images/fesdulo2025/fesdulo-30.jpg",
+      "/images/fesdulo2025/fesdulo-31.jpg"
+    ]
+  },
+  "events": [
+    {
+      "id": "fesdulo-2025",
+      "title": "FESDULO Karawang 2025: Festival Durian Loji yang Membanggakan Daerah",
+      "description": "Festival Durian Lokal tahun 2025 dengan tema keberlanjutan dan inovasi pertanian.",
+      "date": "18-20 Desember 2025",
+      "activities": [
+        "Workshop Agrikultur",
+        "Pameran Produk Lokal",
+        "Seminar Teknologi",
+        "Kompetisi Inovasi"
+      ],
+      "photosKey": "fesdulo-2025"
+    }
+  ],
+  "dewanPengawas": [
+    { "name": "Ivan Kuntara", "position": "Ketua", "icon": "Crown" },
+    { "name": "Hendi", "position": "Sekretaris", "icon": "User" },
+    { "name": "Nandang", "position": "Anggota", "icon": "Shield" },
+    { "name": "Sari Nurmiasih", "position": "Anggota", "icon": "Shield" },
+    { "name": "Mahdan", "position": "Anggota", "icon": "Shield" },
+    { "name": "Dedi Sudrajat", "position": "Anggota", "icon": "Shield" }
+  ],
+  "pengurusInti": [
+    { "name": "Nani Dwi Astuti", "position": "Ketua", "icon": "Crown" },
+    { "name": "Didi Ruhiyat", "position": "Wakil Ketua", "icon": "Star" },
+    { "name": "Hafidz Ilman Albana", "position": "Sekretaris", "icon": "User" },
+    { "name": "Fyar Fathurrohman", "position": "Bendahara", "icon": "User" }
+  ],
+  "divisi": [
+    {
+      "name": "Divisi Pengembangan Alumni dan Organisasi",
+      "ketua": "Mohamad Ramdoni",
+      "sekretaris": "Otih Rohayati",
+      "anggota": ["Opang Santika", "Herdi", "Aa Rahmat"]
+    },
+    {
+      "name": "Divisi Media Publikasi dan Humas",
+      "ketua": "Deden Jaelani Firdaus",
+      "sekretaris": "Indah Nurul",
+      "anggota": ["Tita Neneng", "Lia Anggraeni", "Aang Ansori"]
+    },
+    {
+      "name": "Divisi Inovasi dan Teknologi",
+      "ketua": "Ajud Tarjudin",
+      "sekretaris": "Cecep Khoer A",
+      "anggota": ["Yayat Ruhiyat", "Fathan N"]
+    },
+    {
+      "name": "Divisi Sosial dan Kesejahteraan",
+      "ketua": "Sely Septiani",
+      "sekretaris": "Listiani",
+      "anggota": ["Yesi Distianingsih", "Lis", "Cita"]
+    },
+    {
+      "name": "Divisi Kerjasama dan Bisnis",
+      "ketua": "Alghie D",
+      "sekretaris": "Rika S",
+      "anggota": ["Rd Ade Komarudin"]
+    }
+  ]
+}

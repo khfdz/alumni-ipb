@@ -1,0 +1,97 @@
+{
+  "events": [
+{
+  "id": "fesdulo-2025",
+  "slug": "fesdulo-karawang-2025",
+  "title": "FESDULO Karawang 2025",
+  "description": "FESDULO Karawang 2025 kembali hadir pada 18 hingga 20 Desember 2025 sebagai perayaan tahunan yang mengangkat kekayaan durian lokal Karawang.",
+  "theme": "Keberlanjutan dan Inovasi Pertanian",
+  "startDate": "2025-12-18",
+  "endDate": "2025-12-20",
+  "activities": [
+    "Workshop Agrikultur",
+    "Pameran Produk Lokal",
+    "Seminar Teknologi",
+    "Kompetisi Inovasi"
+  ],
+  "paragraph1": "Festival ini dirancang sebagai ruang kolaboratif antara petani lokal, pengusaha UMKM, serta penggiat teknologi agrikultur. Selain memamerkan produk durian Karawang yang khas, pengunjung juga dapat belajar mengenai inovasi pertanian berkelanjutan.",
+  "paragraph2": "FESDULO 2025 tidak hanya sekadar festival, tetapi juga forum inspiratif untuk menggali potensi pertanian lokal. Workshop, seminar, dan kompetisi teknologi akan mewarnai kegiatan selama tiga hari penuh semangat.",
+  "paragraph3": "",
+  "paragraph4": "",
+  "paragraph5": "",
+  "photos": [
+    "/fesdulo2025/fesdulo-1.jpg",
+    "/fesdulo2025/fesdulo-2.jpg",
+    "/fesdulo2025/fesdulo-3.jpg",
+    "/fesdulo2025/fesdulo-4.jpg",
+    "/fesdulo2025/fesdulo-5.jpg",
+    "/fesdulo2025/fesdulo-6.jpg",
+    "/fesdulo2025/fesdulo-7.jpg",
+    "/fesdulo2025/fesdulo-8.jpg",
+    "/fesdulo2025/fesdulo-9.jpg",
+    "/fesdulo2025/fesdulo-10.jpg",
+    "/fesdulo2025/fesdulo-11.jpg",
+    "/fesdulo2025/fesdulo-12.jpg",
+    "/fesdulo2025/fesdulo-13.jpg",
+    "/fesdulo2025/fesdulo-14.jpg",
+    "/fesdulo2025/fesdulo-15.jpg",
+    "/fesdulo2025/fesdulo-16.jpg",
+    "/fesdulo2025/fesdulo-17.jpg",
+    "/fesdulo2025/fesdulo-18.jpg",
+    "/fesdulo2025/fesdulo-19.jpg",
+    "/fesdulo2025/fesdulo-20.jpg",
+    "/fesdulo2025/fesdulo-21.jpg",
+    "/fesdulo2025/fesdulo-22.jpg",
+    "/fesdulo2025/fesdulo-23.jpg",
+    "/fesdulo2025/fesdulo-24.jpg",
+    "/fesdulo2025/fesdulo-25.jpg",
+    "/fesdulo2025/fesdulo-26.jpg",
+    "/fesdulo2025/fesdulo-27.jpg",
+    "/fesdulo2025/fesdulo-28.jpg",
+    "/fesdulo2025/fesdulo-29.jpg"
+  ]
+},
+
+    {
+      "id": "fesdulo-2024",
+      "slug": "fesdulo-karawang-2024",
+      "title": "FESDULO Karawang 2024",
+      "description": "FESDULO Karawang 2024 sukses digelar pada 14 hingga 16 Desember 2024 dengan tema 'Bangga Durian Lokal'...",
+      "theme": "Bangga Durian Lokal",
+      "startDate": "2024-12-14",
+      "endDate": "2024-12-16",
+      "activities": [
+        "Lomba Olahan Durian",
+        "Talkshow Petani Milenial",
+        "Bazar Makanan Lokal",
+        "Pelatihan Pertanian",
+        "Pameran Hasil Tani"
+      ],
+      "photos": [
+        "/fesdulo2024/fesdulo-1.jpg",
+        "/fesdulo2024/fesdulo-2.jpg",
+        "/fesdulo2024/fesdulo-3.jpg"
+      ]
+    },
+    {
+      "id": "fesdulo-2023",
+      "slug": "fesdulo-karawang-2023",
+      "title": "FESDULO Karawang 2023",
+      "description": "FESDULO Karawang 2023 diselenggarakan pada 10 hingga 12 Desember 2023 dengan semangat memperkenalkan durian lokal Karawang...",
+      "theme": "Dari Karawang untuk Nusantara",
+      "startDate": "2023-12-10",
+      "endDate": "2023-12-12",
+      "activities": [
+        "Parade Durian",
+        "Lomba Makan Durian",
+        "Bincang Petani",
+        "Pengenalan Varietas Durian"
+      ],
+      "photos": [
+        "/fesdulo2023/fesdulo-1.jpg",
+        "/fesdulo2023/fesdulo-2.jpg",
+        "/fesdulo2023/fesdulo-3.jpg"
+      ]
+    }
+  ]
+}

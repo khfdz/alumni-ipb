@@ -1,0 +1,48 @@
+{
+  "dewanPengawas": [
+    { "name": "Ivan Kuntara", "position": "Ketua", "icon": "Crown" },
+    { "name": "Hendi", "position": "Sekretaris", "icon": "User" },
+    { "name": "Nandang", "position": "Anggota", "icon": "Shield" },
+    { "name": "Sari Nurmiasih", "position": "Anggota", "icon": "Shield" },
+    { "name": "Mahdan", "position": "Anggota", "icon": "Shield" },
+    { "name": "Dedi Sudrajat", "position": "Anggota", "icon": "Shield" }
+  ],
+  "pengurusInti": [
+    { "name": "Nani Dwi Astuti", "position": "Ketua", "icon": "Crown" },
+    { "name": "Didi Ruhiyat", "position": "Wakil Ketua", "icon": "Star" },
+    { "name": "Hafidz Ilman Albana", "position": "Sekretaris", "icon": "User" },
+    { "name": "Fyar Fathurrohman", "position": "Bendahara", "icon": "User" }
+  ],
+  "divisi": [
+    {
+      "name": "Divisi Pengembangan Alumni dan Organisasi",
+      "ketua": "Mohamad Ramdoni",
+      "sekretaris": "Otih Rohayati",
+      "anggota": ["Opang Santika", "Herdi", "Aa Rahmat"]
+    },
+    {
+      "name": "Divisi Media Publikasi dan Humas",
+      "ketua": "Deden Jaelani Firdaus",
+      "sekretaris": "Indah Nurul",
+      "anggota": ["Tita Neneng", "Lia Anggraeni", "Aang Ansori"]
+    },
+    {
+      "name": "Divisi Inovasi dan Teknologi",
+      "ketua": "Ajud Tarjudin",
+      "sekretaris": "Cecep Khoer A",
+      "anggota": ["Yayat Ruhiyat", "Fathan N"]
+    },
+    {
+      "name": "Divisi Sosial dan Kesejahteraan",
+      "ketua": "Sely Septiani",
+      "sekretaris": "Listiani",
+      "anggota": ["Yesi Distianingsih", "Lis", "Cita"]
+    },
+    {
+      "name": "Divisi Kerjasama dan Bisnis",
+      "ketua": "Alghie D",
+      "sekretaris": "Rika S",
+      "anggota": ["Rd Ade Komarudin"]
+    }
+  ]
+}
